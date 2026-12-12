@@ -12,7 +12,7 @@
 
 ## 最新存储维护
 
-OMS 最近一对发布备份生成于 12 月 13 日 04:50:20 和 04:51:04，主机和 F 盘受限副本均已核对完整性。运行包、回退目标与共享根盘余量取[谱面资料发布](../../../oms-web/doc_md/production-maintenance.md#2026-12-13-bms-物量与-bpm)，云端全备目录取 [11 月 22 日只读记录](../../../oms-web/doc_md/production-maintenance.md#2026-11-22-只读运行复核)，对象密文回读取 [11 月 19 日收据](../../../oms-web/doc_md/production-maintenance.md#2026-11-19-依赖安全维护)。日志预算、冷迁出与历史对象定位见[存储镜像](shared-storage-offload-20261102.md)与[分层归档](../../../../oms-server/oms-backend/doc_md/other/netdisk-layout-20261017.md)。
+OMS 最近一对发布备份生成于 12 月 13 日 04:50:20 和 04:51:04，主机和 F 盘受限副本均已核对完整性。运行包与回退目标取[谱面资料发布](../../../oms-web/doc_md/production-maintenance.md#2026-12-13-bms-物量与-bpm)，最新盘量、云端全备目录与新增对象的密文回读取[12 月 13 日复核](../../../oms-web/doc_md/production-maintenance.md#2026-12-13-自动备份复核)。日志预算、冷迁出与历史对象定位见[存储镜像](shared-storage-offload-20261102.md)与[分层归档](../../../../oms-server/oms-backend/doc_md/other/netdisk-layout-20261017.md)。
 
 [ECS CDT 升级](aliyun-backup-cost-20261017.md)已登记，实际抵扣仍待出账核对；新 Linux 整机启动及云端新范围解密也各有独立未完成门。上传 / 密文回读或 timer waiting 不能关闭这些门，Shiro 认知不进入追加式全备。
 
