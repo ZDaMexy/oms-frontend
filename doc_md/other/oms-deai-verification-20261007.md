@@ -6,7 +6,7 @@
 
 开工客户端 master `3cd92e1`、Website main `8b934624`、Backend main `94fd491`、Dev Bridge main `5156839` 均在线 fetch 后为 0/0。当前运行身份于本日 03:34 CST 独立只读核对，仍为 `d1f052b93a81-22b4ee54f237`，release-manifest SHA `3370fbfbcb7d47f5f59a268694edecc96c973920b130e185f8b95473c8e3045c`；文档 HEAD 不冒充运行文件。
 
-固定 osu-web `2c596022a1345fbed288978e7fa5304df0359f50` 保持；来源 JSON 的原上游 blob SHA 未改，只更新真实本地修改说明和日期。AGPL、对应修改源码、固定依赖与源码下载继续随发布。新客户端源码 `6168791c2cd4da2386de467c3fa5a116b3bb26e7` 已提交 / 推送，原账号与查榜修改的实际证据见[客户端报告](F:/oms/doc_md/other/OMS_IR_UI_REVIEW_20261007.md)。没有制作 Windows 发行物。
+固定 osu-web `2c596022a1345fbed288978e7fa5304df0359f50` 保持；来源 JSON 的原上游 blob SHA 未改，只更新真实本地修改说明和日期。AGPL、对应修改源码、固定依赖与源码下载继续随发布。新客户端源码 `6168791c2cd4da2386de467c3fa5a116b3bb26e7` 已提交 / 推送，原账号与查榜修改的实际证据见[客户端报告](../../../../oms/doc_md/other/OMS_IR_UI_REVIEW_20261007.md)。没有制作 Windows 发行物。
 
 原始 82 个未提交治理 / legacy 资产 / 删除路径继续保全，精确指纹报告在 `F:/oms/artifacts/oms-player-site-20261005/original-dirty-guard-deai-20261007-r1.json` 与 r2；选择性提交不包含它们。只修改当前实际加载的门户 / IR、React / Less 和必要事实文档，未进入聊天、presence、多人、官网谱包托管、地力或 PP 规则。
 
@@ -49,4 +49,4 @@
 
 玩家验收从普通刷新[首页](https://oms.zdamexy.work/)开始：看新闻 / 帖子 → 独立下载 / 入门帮助；谱面浏览 → 切下载来源并核实际跳转；个人页 → 最佳 / 最近更新 / 帖子，核本人管理只对本人出现；玩家榜 / 同谱榜 → 单 / 多 / 全 / 空来源及同条件，检查空本页仍可返回。IR 切 mania 时应无原 EX 控件、显示通过；BMS 独立灯与旧 LR2IR ID / 未知条件仍可查看。
 
-客户端从 VS Code 非调试启动按[真实窗口路径](F:/oms/doc_md/other/OMS_IR_UI_REVIEW_20261007.md#真人路径与剩余项)验收。实际字体、间距、窄屏、窗口焦点与整体观感仍待用户签收，不用“没有确定源码项”宣称完全去 AI 味。P/C、固定宿主交分 / 原生读榜、两端同谱与实际原包入库仍明确未完成。
+客户端从 VS Code 非调试启动按[真实窗口路径](../../../../oms/doc_md/other/OMS_IR_UI_REVIEW_20261007.md#真人路径与剩余项)验收。实际字体、间距、窄屏、窗口焦点与整体观感仍待用户签收，不用“没有确定源码项”宣称完全去 AI 味。P/C、固定宿主交分 / 原生读榜、两端同谱与实际原包入库仍明确未完成。

@@ -31,7 +31,7 @@ python -m http.server 8080 --bind 127.0.0.1
 
 原静态方案的账号、帖子 / 回复与动态地址需要 Nginx 静态路由和 Backend API 同源提供；当时 Backend 单独启动只挂 `ir/`。旧隔离预览探针及其范围见 [verification](doc_md/mainline/verification.md)，后端说明见 [Backend 运行与验证](../../oms-server/oms-backend/doc_md/mainline/verification.md)。这些步骤不用于现原版网站，当前本地运行取 [OMS Web 本地说明](../oms-web/doc_md/local-use-and-recovery.md)。
 
-在本仓库运行 `node scripts/verify.mjs` 检查多页导航、本地资源和 JavaScript 语法；真实交互、数据持久保存、权限与窄屏另行验收。本机开发检查 shell 先执行 `. F:\zdamexy-workspace\oms\UseDevelopmentStorage.ps1`，临时与证据放 F 盘。
+核查旧页面在本仓库运行 `node scripts/verify.mjs`，无需安装依赖或重建。涉及同源服务、真实交互或布局时按[旧站验证](doc_md/mainline/verification.md)查对应步骤，临时文件与证据放 F 盘。
 
 ## 维护与发布
 

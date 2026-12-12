@@ -4,18 +4,9 @@
 
 ## 旧设计检查范围与可复跑方法
 
-2026-10-04 社区改版验收首页、独立下载 / 帮助、社区列表 / 新帖 / 固定详情、账号与 IR 统一入口。旧 `assets/` 演奏和三语数据只保留归档，当次不重新签收旧演奏 / 判定交互。原结果见 [旧站历史](changelog.md#旧静态站进展与计划归档)；后续专项验证在 [dev-progress](dev-progress.md) 留当前摘要，详细证据按日期归入 [changelog](changelog.md)。本说明是方法而非完成证据。
-
-在本仓库执行：
-
-```powershell
-. F:\zdamexy-workspace\oms\UseDevelopmentStorage.ps1
-node scripts/verify.mjs
-```
-
-使用 Node.js 内置模块，无需安装前端依赖或构建。检查新多页本地引用、导航、资源和 JavaScript 语法；检查器本身变化时补相应 focused 验证。静态检查不能证明真实 API、浏览器布局、权限、持久保存、客户端事实或生产发布。
-
-跨仓导航、统一阶段与 [Client Bridge 事实登记](../../../../oms-server/oms_client_bridge_md/doc_md/mainline/facts.md#事实登记) 由 [Dev Bridge 工作区验证](../../../../oms-server/dev_bridge_md/doc_md/mainline/verification.md) 负责；退出当前页面的旧能力消费者应移除，原事实 / 来源 / 待复核状态不因重构而改变。
+- **文档与设施镜像** 沿修改入口核对历史时间和实际去向。跨仓导航、阶段与[事实登记](../../../../oms-server/oms_client_bridge_md/doc_md/mainline/facts.md#事实登记)通过[工作区检查](../../../../oms-server/dev_bridge_md/doc_md/mainline/verification.md#文档与事实登记)核对一次。仅改记录无需执行旧站脚本。
+- **旧静态页面** 在本仓运行 `node scripts/verify.mjs`，只用 Node 内置模块读取已保全文件和检查脚本语法，不安装依赖或重建。覆盖导航、锚点、本地资源和 CSP。生成的下载文件须核实际导出包与来源，不能用静态检查代替。
+- **回退兼容性** 先核[当前源与切换条件](../../../oms-web/doc_md/production-maintenance.md#保留当前库的设计与源码回退)。按受影响范围检查同源服务、权限、数据保留与布局。下列浏览器、缓存与恢复方法来自[旧站历史](changelog.md#旧静态站进展与计划归档)，静态页未复用时不对现站运行旧公网脚本。
 
 ## 同源服务与真实闭环
 
