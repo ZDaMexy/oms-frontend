@@ -1,6 +1,7 @@
 # 调研与运维
 
-- [2026-11-22 双站只读复核](changelog.md#2026-11-22-双站只读复核)。当前裸仓 / current 水位及有限 HTTPS。
+- [双站状态与证据日期](dev-progress.md)区分首页可达性、应用发布备份和云端回读。现行 OMS 运行包和直接回退取[官网维护](../../../oms-web/doc_md/production-maintenance.md#当前来源与运行位置)。
+- [2026-11-22 双站只读复核](changelog.md#2026-11-22-双站只读复核)记录当日部署裸仓、运行包及 HTTPS 检查。
 - [2026-11-19 共享主机安全维护](shared-server-security-20261119.md)。Nginx、OMS Web、Shiro 和 glibc 补丁及重启后实测。
 - [2026-11-12 共享主机安全体检与补丁](shared-server-security-20261112.md)：内核 149（CVE-2026-98432）、MPTCP 关闭、Node 22.23.5 等 apt 安全更新；应用层已在修复版。
 
