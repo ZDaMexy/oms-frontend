@@ -12,13 +12,13 @@
 
 ## 最新存储维护
 
-OMS 最近一对发布备份生成于 12 月 13 日 04:50:20 和 04:51:04，主机和 F 盘受限副本均已核对完整性。运行包与回退目标取[谱面资料发布](../../../oms-web/doc_md/production-maintenance.md#2026-12-13-bms-物量与-bpm)，最新盘量、云端全备目录与新增对象的密文回读取[12 月 13 日复核](../../../oms-web/doc_md/production-maintenance.md#2026-12-13-自动备份复核)。日志预算、冷迁出与历史对象定位见[存储镜像](shared-storage-offload-20261102.md)与[分层归档](../../../../oms-server/oms-backend/doc_md/other/netdisk-layout-20261017.md)。
+OMS 最近一对发布备份生成于 12 月 14 日 19:07:53 和 19:08:47，主机和 F 盘受限副本均已核对完整性。运行包、回退目标和切换后盘量取[游客身份发布](../../../oms-web/doc_md/production-maintenance.md#2026-12-14-游客身份与续期)，此前的云端全备目录与新增对象的密文回读取[12 月 13 日复核](../../../oms-web/doc_md/production-maintenance.md#2026-12-13-自动备份复核)。日志预算、冷迁出与历史对象定位见[存储镜像](shared-storage-offload-20261102.md)与[分层归档](../../../../oms-server/oms-backend/doc_md/other/netdisk-layout-20261017.md)。
 
 [ECS CDT 升级](aliyun-backup-cost-20261017.md)已登记，实际抵扣仍待出账核对；新 Linux 整机启动及云端新范围解密也各有独立未完成门。上传 / 密文回读或 timer waiting 不能关闭这些门，Shiro 认知不进入追加式全备。
 
 ## 双站观察与证据日期
 
-12 月 13 日 04:50 CST，OMS 谱面资料修正切换了服务、网页缓存路径和 Nginx include。已备份旧配置，检查后重载，双站 HTTPS、业务服务和备份定时器均已核对。Homepage 内容未发布。见[切换收据](../../../oms-web/doc_md/production-maintenance.md#2026-12-13-bms-物量与-bpm)。Homepage 裸仓和公开文件身份取 [11 月 22 日只读复核](changelog.md#2026-11-22-双站只读复核)。四域名、OMS 两个健康地址和协议取 [11 月 19 日镜像](shared-server-security-20261119.md)。续期任务和回调见[维护计划](dev-plan.md#后续维护)。
+12 月 14 日 19:08 CST，OMS 游客身份修正切换了服务、网页缓存路径和 Nginx include。已备份旧配置，检查后重载，双站 HTTPS、证书指纹、HTTP 跳转、业务服务和备份定时器均已核对。Homepage 正文摘要未变，未发布主页内容。见[切换收据](../../../oms-web/doc_md/production-maintenance.md#2026-12-14-游客身份与续期)。Homepage 裸仓和公开文件身份取 [11 月 22 日只读复核](changelog.md#2026-11-22-双站只读复核)。四域名、OMS 两个健康地址和协议取 [11 月 19 日镜像](shared-server-security-20261119.md)。续期任务和回调见[维护计划](dev-plan.md#后续维护)。
 
 ## 本地与生产版本
 
