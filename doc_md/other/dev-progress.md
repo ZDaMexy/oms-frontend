@@ -22,11 +22,11 @@ OMS 发布前后的主机备份和 F 盘受限副本、切换后盘量以[当前
 
 当日 06:08 完成[加密全备](../../../oms-web/doc_md/production-maintenance.md#2026-12-15-自动备份复核)。07:50 [Shiro 查谱增量](../../../../Shiro-Agent/doc_md/mainline/production.md#2026-12-15-查谱增量发布)切换后，双站首页与配置台登录页仍为 200，Nginx 和 OMS 的进程未换。该次增量晚于当天备份。
 
-Homepage 裸仓和公开文件身份取 [11 月 22 日只读复核](changelog.md#2026-11-22-双站只读复核)。四域名、OMS 两个健康地址和协议取 [11 月 19 日镜像](shared-server-security-20261119.md)。续期任务和回调见[维护计划](dev-plan.md#后续维护)。
+12 月 15 日 19:49 CST，个人站与 OMS 官网首页均返回 HTTPS 200。OMS 仍运行 `1012fd3e12f8-946d6edce522`，Shiro 仍运行 `b243ebb`。四个域名与 OMS 健康地址的检查范围见[11 月 19 日镜像](shared-server-security-20261119.md)。历史公开文件见[11 月 22 日记录](changelog.md#2026-11-22-双站只读复核)，续期与回调见[维护计划](dev-plan.md#后续维护)。
 
 ## 本地与生产版本
 
-Homepage 最新实核部署裸仓仍为 10 月 22 日安全增量，公开文件证据见[只读复核](changelog.md#2026-11-22-双站只读复核)；本地页面和脚本取 [Homepage 主线状态](../../../homepage-website/doc_md/mainline/dev-progress.md)。OMS 的现运行包、旧设计保全和客户端代码各从所属入口读取，后续发布先核实际 current。
+12 月 15 日 19:49 CST 核到 Homepage 部署裸仓 `main` 为 `243431c`。公开页面和独立转发服务见[个人站运行版本](../../../homepage-website/doc_md/other/dev-progress.md#本地与生产版本)。私人对话的 Nginx 片段只属于个人站。OMS 网站的运行和同库回退仍按[现站维护](../../../oms-web/doc_md/production-maintenance.md#当前来源与运行位置)执行。
 
 ## 运行约定与历史
 
