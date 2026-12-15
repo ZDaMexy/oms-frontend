@@ -20,6 +20,6 @@
 
 - 保全本仓真实资源、Git 历史与原未提交差异，不执行旧整站部署 hook。
 - 设计回退保留当前库；兼容性、配对路由与固定 helper 按现行 OMS Web 维护核对。
-- 原客户端来源缺口与待复核状态沿 Client Bridge；旧页面退出公开使用不表示客户端能力不存在或已复验。
+- 旧页面仅用于回退。回退文案如需陈述客户端能力，先核对[来源的适用版本](../../../../oms-server/oms_client_bridge_md/doc_md/mainline/dev-progress.md#风险与待确认)，再核对相应的发行包。
 
 下一步见 [计划](dev-plan.md#当前最近任务)，历史见 [changelog](changelog.md)。
