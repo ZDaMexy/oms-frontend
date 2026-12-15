@@ -1,5 +1,13 @@
 # Frontend Other Changelog
 
+## 2026-12-15 Llama 网页聊天
+
+上海时间 20:57 在 root 专用目录 `/var/backups/zdamexy-homepage/llama-webchat-before-20261215-2057/` 保全 `687807a` 静态文件、站点配置、转发程序、服务单元及原凭据。20:59 通过个人站部署钩子发布 `38ca8a7`，入口和登录方式沿用 [Llama 独立页面](#2026-12-15-llama-独立页面)。更新 Windows 连接程序和 `zdamexy-qwen`，接入限定的生成参数和本机加密记录。个人站 Nginx 专属片段仅放行同源 PDF 解析 worker，通过 BT Nginx 配置检查后重载。
+
+密码校验与设备配对未变。服务器增加独立的浏览器历史密钥，凭据文件限 root 0600，含新密钥的副本为上述受限目录的 `digests-preserve-history.json`。浏览器保存加密记录，服务不保存聊天内容。转发服务重启使原网页会话失效。按[维护说明](../../../homepage-website/scripts/qwen/README.md#修改和恢复)回退，保留现行登录、设备和历史密钥，直接恢复升级前的凭据会导致浏览器旧记录无法解密。
+
+20:57 与 20:59 双站 HTTPS 首页均返回 200，首页内容摘要、证书指纹和两个站点主配置均未变。HTTP 首页均跳转到 HTTPS，缺失的 HTTP 续期文件均为 404，未执行续期。Nginx、OMS IR、目录、OMS Web、Shiro 主进程保持不变。个人站静态页、脚本、RSS 和两份站点地图与本地构建相同。旧页面及旧接口仍为 404，匿名会话无法读取历史密钥或发起对话。
+
 ## 2026-12-15 Llama 独立页面
 
 上海时间 20:22，个人站原版本 `243431c` 的静态文件、站点配置、转发脚本和配对校验资料已保全在 root 专用的 `/var/backups/zdamexy-homepage/llama-before-20261215-2022/`。20:26 通过部署钩子发布 `687807a`。只更新个人站专用 Nginx 片段，通过 BT Nginx 配置检查后重载。转发服务 `zdamexy-qwen` 已随新密码校验配置重启，旧登录会话失效。
