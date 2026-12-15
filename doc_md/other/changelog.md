@@ -1,5 +1,13 @@
 # Frontend Other Changelog
 
+## 2026-12-15 个人站私人对话
+
+上海时间 19:43，在 `/var/backups/zdamexy-homepage/qwen-before-20261215-1943/` 保全个人站原版本 `7d71c1f`、静态文件和站点配置。19:46 经 Homepage 部署钩子发布 `243431c`，19:47 通过 BT Nginx 配置检查并重载。个人站站点配置只增加 `/etc/zdamexy-qwen/qwen.nginx.conf` 引用。`/chat/` 提供验证页面，`/api/qwen/` 交给只监听 `127.0.0.1:18841` 的独立服务 `zdamexy-qwen`。电脑主动连接网站，公网无法直连模型管理接口。
+
+变更前与 19:54 复查时，两个首页均为 HTTPS 200，证书校验通过且指纹未变。HTTP 首页均跳转到 HTTPS，两个域名下不存在的 HTTP 续期文件均返回 404，未执行续期。个人站首页和对话页与发布文件一致。OMS 首页和站点配置摘要未变。Nginx、OMS IR、目录、OMS Web 与 Shiro 的主进程均未更换。
+
+停用或回退先核对后续差异，只撤本站新增引用，按[运维边界](constraints.md#共享运维边界)检查、重载并验证双站。静态页、独立服务和电脑连接程序分别按[个人站维护说明](../../../homepage-website/scripts/qwen/README.md#修改和恢复)处理。此次变更晚于当日 06:08 全备，恢复时需另行核对这部分配置和配对状态。
+
 ## 2026-11-22 双站只读复核
 
 上海时间 18:48 左右，通过既有 SSH 别名读取 Homepage 部署裸仓 `main` 为 `7d71c1f`，OMS current 为 `909f8ff7d4de-c26b894f9f53`，Shiro current 为 `0d7d8dd`，与各自已登记的发布记录一致。BT Nginx 为 1.30.7，Nginx、OMS IR、目录、OMS Web 和 Shiro 服务均为 active。Homepage、OMS 两首页及 Shiro 登录页 HTTPS GET 均为 200，TLS 校验正常；Homepage 公网首页与实际网站根 `index.html` 的 SHA-256 比对一致。
