@@ -4,7 +4,7 @@
 
 ## 最新共享设施变更
 
-12 月 15 日晚，个人站为[私人对话](changelog.md#2026-12-15-个人站私人对话)接入独立转发服务。该记录包含原站备份位置、双站检查与回退范围。
+12 月 15 日 20:26，个人站将[初版对话](changelog.md#2026-12-15-个人站私人对话)改为 [Llama 独立页面](changelog.md#2026-12-15-llama-独立页面)，撤掉首页入口并改用密码登录。备份和 20:28 双站复查取独立页面记录。
 
 共享主机、SSH 别名、运行位置和备份链沿 [11 月 12 日迁移镜像](shared-server-migration-20261112.md)。OMS 当前路由取现官网维护，新版 Shiro 的 Homepage 精确回调与私人 HTTPS 取 [11 月 1 日入口镜像](shiro-qq-webhook-20261101.md#2156-新版共享入口)。各版本如何切换按 [日期化运维索引](README.md) 追溯。
 
@@ -28,7 +28,7 @@ OMS 发布前后的主机备份和 F 盘受限副本、切换后盘量以[当前
 
 ## 本地与生产版本
 
-12 月 15 日 19:49 CST 核到 Homepage 部署裸仓 `main` 为 `243431c`。公开页面和独立转发服务见[个人站运行版本](../../../homepage-website/doc_md/other/dev-progress.md#本地与生产版本)。私人对话的 Nginx 片段只属于个人站。OMS 网站的运行和同库回退仍按[现站维护](../../../oms-web/doc_md/production-maintenance.md#当前来源与运行位置)执行。
+12 月 15 日 20:28 CST 核到 Homepage 部署裸仓 `main` 为 `687807a`。页面和转发服务见[个人站运行版本](../../../homepage-website/doc_md/other/dev-progress.md#本地与生产版本)。Llama 的 Nginx 片段只属于个人站。OMS 网站的运行和同库回退仍按[现站维护](../../../oms-web/doc_md/production-maintenance.md#当前来源与运行位置)执行。
 
 ## 运行约定与历史
 

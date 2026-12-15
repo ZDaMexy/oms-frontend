@@ -1,5 +1,13 @@
 # Frontend Other Changelog
 
+## 2026-12-15 Llama 独立页面
+
+上海时间 20:22，个人站原版本 `243431c` 的静态文件、站点配置、转发脚本和配对校验资料已保全在 root 专用的 `/var/backups/zdamexy-homepage/llama-before-20261215-2022/`。20:26 通过部署钩子发布 `687807a`。只更新个人站专用 Nginx 片段，通过 BT Nginx 配置检查后重载。转发服务 `zdamexy-qwen` 已随新密码校验配置重启，旧登录会话失效。
+
+个人站取消首页入口，独立页面为 `/llama/`，接口和设备连接统一使用 `/llama/api/`。旧页面 `/chat/` 和旧状态接口已返回 404。浏览器只需输入个人密码，会话 Cookie 限定新接口路径。电脑继续凭独立设备密钥主动连接，服务仍只监听回环。恢复时保留新密码和设备配对，并同步页面、Nginx、转发程序及 Windows 连接程序的路径，见[维护说明](../../../homepage-website/scripts/qwen/README.md#修改和恢复)。
+
+20:21 和 20:28 核对两站，首页均为 HTTPS 200、证书指纹未变，HTTP 首页均跳转至 HTTPS。缺失的 HTTP 续期文件均为 404，未执行续期。两个站点的主配置文件、OMS 首页摘要及 Nginx、OMS IR、目录、OMS Web、Shiro 主进程保持不变。个人站主要页面、RSS、两份站点地图与本地构建一致，独立页设置 `noindex, nofollow`，站点地图未列出。
+
 ## 2026-12-15 个人站私人对话
 
 上海时间 19:43，在 `/var/backups/zdamexy-homepage/qwen-before-20261215-1943/` 保全个人站原版本 `7d71c1f`、静态文件和站点配置。19:46 经 Homepage 部署钩子发布 `243431c`，19:47 通过 BT Nginx 配置检查并重载。个人站站点配置只增加 `/etc/zdamexy-qwen/qwen.nginx.conf` 引用。`/chat/` 提供验证页面，`/api/qwen/` 交给只监听 `127.0.0.1:18841` 的独立服务 `zdamexy-qwen`。电脑主动连接网站，公网无法直连模型管理接口。
