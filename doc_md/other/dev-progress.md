@@ -4,6 +4,8 @@
 
 ## 最新共享设施变更
 
+12 月 16 日 21:45 CST，个人站为失效的网页链接接入[站内 404 页](changelog.md#2026-12-16-个人站改版与失效链接)。站点配置已备份，双站 HTTPS、HTTP 跳转和续期路径已复查。
+
 12 月 15 日 20:59，个人站升级 [Llama 网页聊天](changelog.md#2026-12-15-llama-网页聊天)，增加本机加密记录、附件文字提取与模型参数设置。路径和登录方式沿用 [Llama 独立页面](changelog.md#2026-12-15-llama-独立页面)。备份、密钥保留和双站复查见本次发布记录。
 
 共享主机、SSH 别名、运行位置和备份链沿 [11 月 12 日迁移镜像](shared-server-migration-20261112.md)。OMS 当前路由取现官网维护，新版 Shiro 的 Homepage 精确回调与私人 HTTPS 取 [11 月 1 日入口镜像](shiro-qq-webhook-20261101.md#2156-新版共享入口)。各版本如何切换按 [日期化运维索引](README.md) 追溯。
@@ -27,6 +29,8 @@ OMS 发布前后的主机备份和 F 盘受限副本、切换后盘量以[当前
 12 月 15 日 19:49 CST，个人站与 OMS 官网首页均返回 HTTPS 200。OMS 仍运行 `1012fd3e12f8-946d6edce522`，Shiro 仍运行 `b243ebb`。四个域名与 OMS 健康地址的检查范围见[11 月 19 日镜像](shared-server-security-20261119.md)。历史公开文件见[11 月 22 日记录](changelog.md#2026-11-22-双站只读复核)，续期与回调见[维护计划](dev-plan.md#后续维护)。
 
 ## 本地与生产版本
+
+12 月 16 日 21:43 CST，Homepage 已发布 `8318542`。当前静态版本与回退点见[个人站运行版本](../../../homepage-website/doc_md/other/dev-progress.md#本地与生产版本)。本次未发布 OMS 官网。
 
 12 月 15 日 20:59 CST 核到 Homepage 部署裸仓 `main` 为 `38ca8a7`。页面和转发服务见[个人站运行版本](../../../homepage-website/doc_md/other/dev-progress.md#本地与生产版本)。Llama 的 Nginx 片段只属于个人站。OMS 网站的运行和同库回退仍按[现站维护](../../../oms-web/doc_md/production-maintenance.md#当前来源与运行位置)执行。
 

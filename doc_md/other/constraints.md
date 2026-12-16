@@ -18,7 +18,7 @@
 - 服务器 `47.95.29.3`（2026-11-12 迁移自 `39.105.55.78`）同时承载 OMS 官网与 Homepage；两者网站根、部署仓库和发布流程独立。
 - 服务器连接只使用 SSH 别名 `ssh zdamexy-srv`（现指向新机 47.95.29.3），不得改用裸 IP 直连。旧机回退别名 `zdamexy-old`（39.105.55.78，已停止）。
 - 2026-10-04旧静态社区与IR共用Backend不可变目录，Nginx从 `/opt/oms-ir/current/web` 提供指定页面和资源，来源见[当次社区记录](community-infrastructure-20261004.md)。该位置不代表现原版PHP路由；旧 `git push deploy main` 整站检出链只保留历史，不用于当前官网。
-- 生产 push 必须由用户明确授权；修改共享 Nginx、TLS 或服务配置前必须备份，配置变更后、重载前执行对应配置检查（BT Nginx 使用 `/www/server/nginx/sbin/nginx -t`），并在变更前后同时验证两个站点。
+- Homepage 的[持续发布授权](../../../homepage-website/doc_md/other/constraints.md#homepage-发布与回退)仅限个人站，旧站部署钩子仍停用。修改共享 Nginx、TLS 或服务配置前必须备份，配置变更后、重载前执行对应配置检查（BT Nginx 使用 `/www/server/nginx/sbin/nginx -t`），并在变更前后同时验证两个站点。
 - BT 的 Nginx 重载使用 `/etc/init.d/nginx reload`，其二进制与主配置是 `/www/server/nginx/sbin/nginx`、`/www/server/nginx/conf/nginx.conf`，不得误用系统另一套 `/usr/sbin/nginx`。
 - 证书位于 `/www/server/panel/vhost/cert/<域名>/`；`/.well-known/` 保留 HTTP 续期入口，证书与续期链路不得被站点发布破坏。服务器版本与已安装证书元信息取 [2026-09-09 历史观察](changelog.md#2026-09-09-双站观察与版本差异)，后续双站公开证据取 [进展](dev-progress.md#双站观察与证据日期)；旧有效期与静态路径检查不代表当前证书或实际续期已重验。
 - 外部信息应注明来源、日期与适用范围；未经确认的想法不得直接进入正式计划。

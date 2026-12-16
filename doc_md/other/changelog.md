@@ -1,5 +1,13 @@
 # Frontend Other Changelog
 
+## 2026-12-16 个人站改版与失效链接
+
+上海时间 21:43，Homepage 部署钩子发布 `8318542`。原版本 `38ca8a7` 的 210 个静态文件已在本机逐个比对 SHA-256。新版 236 个文件与本地构建一致。示范文章已删除，RSS 无条目，站点地图只含首页、博客和关于。
+
+21:45，旧链接已返回 404，但只显示 Nginx 默认页。备份个人站配置到服务器 root 专用目录 `/var/backups/zdamexy-homepage/pages-before-20261216-2146/zdamexy.work.conf`，在本站普通网页和原有 HTML 等文档规则内接入 `error_page 404 /404.html`。BT Nginx 检查通过后重载。旧文章目录及其 `index.html` 均返回 404，正文与本站 `404.html` 一致。改配置前后双站 HTTPS 首页均为 200，各自的正文摘要与证书指纹未变。HTTP 首页均 301 到 HTTPS，缺失的 HTTP 续期文件均返回 404，未执行续期。OMS 站点配置、个人站转发片段和 Nginx 主进程未变。
+
+回退页面时按[个人站发布与回退约定](../../../homepage-website/doc_md/other/constraints.md#homepage-发布与回退)恢复受影响的源码与依赖，保留已清空的文章目录。旧版没有定制 404 页，若恢复该版，同时对照上述备份撤销本站新增的两处错误页映射，检查配置、重载并复核双站。已在本地用旧版源码与当前空文章目录完成独立安装和验证，未执行线上回退。
+
 ## 2026-12-15 Llama 网页聊天
 
 上海时间 20:57 在 root 专用目录 `/var/backups/zdamexy-homepage/llama-webchat-before-20261215-2057/` 保全 `687807a` 静态文件、站点配置、转发程序、服务单元及原凭据。20:59 通过个人站部署钩子发布 `38ca8a7`，入口和登录方式沿用 [Llama 独立页面](#2026-12-15-llama-独立页面)。更新 Windows 连接程序和 `zdamexy-qwen`，接入限定的生成参数和本机加密记录。个人站 Nginx 专属片段仅放行同源 PDF 解析 worker，通过 BT Nginx 配置检查后重载。
