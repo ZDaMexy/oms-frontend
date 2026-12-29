@@ -30,7 +30,7 @@ OMS 发布前后的主机备份和 F 盘受限副本、切换后盘量以[当前
 
 ## 本地与生产版本
 
-12 月 16 日 21:43 CST，Homepage 已发布 `8318542`。当前静态版本与回退点见[个人站运行版本](../../../homepage-website/doc_md/other/dev-progress.md#本地与生产版本)。本次未发布 OMS 官网。
+个人站的现行版、直接回退点和本机保留包从[个人站运行版本](../../../homepage-website/doc_md/other/dev-progress.md#本地与生产版本)查询。12 月 16 日 21:43 CST 发布的 `8318542` 是 12 月 22 日六次发布前的版本，当时未发布 OMS 官网。
 
 12 月 15 日 20:59 CST 核到 Homepage 部署裸仓 `main` 为 `38ca8a7`。页面和转发服务见[个人站运行版本](../../../homepage-website/doc_md/other/dev-progress.md#本地与生产版本)。Llama 的 Nginx 片段只属于个人站。OMS 网站的运行和同库回退仍按[现站维护](../../../oms-web/doc_md/production-maintenance.md#当前来源与运行位置)执行。
 
